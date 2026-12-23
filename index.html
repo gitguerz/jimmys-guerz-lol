@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<!-- Tells the browser this is a modern HTML5 page -->
+<html lang="en">
+<!-- Page language is English, for screen readers and search engines -->
+<head>
+  <!-- Head holds info about the page, not visible content -->
+  <meta charset="utf-8">
+  <!-- Lets the page show any character -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Makes the page fit phone screens instead of zooming out -->
+  <meta name="robots" content="noindex, nofollow">
+  <!-- Keeps this concept out of Google so it never competes with the real shop -->
+  <title>Jimmy's Auto Care — Website Concept by Guerz</title>
+  <!-- Text shown on the browser tab -->
+  <meta name="description" content="A homepage concept for Jimmy's Auto Care on South Robinson Avenue in Newburgh, NY, designed by Guerz.">
+  <!-- Short summary for link previews -->
+  <meta name="theme-color" content="#17181C">
+  <!-- Tints the phone browser bar to match the header -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <!-- Opens the connection to Google Fonts early so fonts load faster -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Same, for the server that sends the font files -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@700;800&family=Inter:wght@400;600;700&display=swap">
+  <!-- Loads two fonts: Saira Condensed for headings, Inter for body text -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- Loads all the site's styles from one shared file -->
+</head>
+<body>
+  <!-- Body holds everything people see -->
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <!-- Hidden link that appears on keyboard focus so keyboard users can jump past the nav -->
+
+  <p class="concept-banner">Concept homepage by <a href="https://guerz.lol">Guerz</a>. Not Jimmy's Auto Care's official site.</p>
+  <!-- Honest label so nobody mistakes this for the real site -->
+
+  <header class="site-header">
+    <!-- Top bar with the name and navigation -->
+    <div class="header-inner wrap">
+      <!-- Keeps the header content in the centered column -->
+      <a class="logo" href="#top">Jimmy's<span>Auto Care</span></a>
+      <!-- The shop's name, which links back to the top -->
+      <nav aria-label="Main">
+        <!-- Main navigation, labeled for screen readers -->
+        <a class="nav-link" href="#services">Services</a>
+        <!-- Jumps to the services -->
+        <a class="nav-link" href="#reviews">Reviews</a>
+        <!-- Jumps to the reviews -->
+        <a class="nav-link" href="#visit">Visit</a>
+        <!-- Jumps to the address and hours -->
+        <a class="btn btn-primary" href="tel:+18455612687">Call 845-561-2687</a>
+        <!-- Tapping on a phone starts a call -->
+      </nav>
+    </div>
+  </header>
+  <div class="flag-stripe" aria-hidden="true"></div>
+  <!-- Checkered-flag strip under the header -->
+
+  <main id="main">
+    <!-- Main content; the skip link lands here -->
+
+    <section id="top" class="hero">
+      <!-- First screen: full-width photo with the headline on top -->
+      <img class="hero-img" src="images/hero.jpg" alt="A clean neighborhood auto repair shop with its garage door open and a sedan up on the lift" width="1600" height="900">
+      <!-- Hero photo; width and height stop the page jumping while it loads -->
+      <div class="hero-shade"></div>
+      <!-- Dark gradient over the photo so the white text stays readable -->
+      <div class="hero-text wrap">
+        <!-- The words that sit on top of the photo -->
+        <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span> 4.5 from 79 Google reviews</p>
+        <!-- Star rating badge -->
+        <h1>Honest auto repair in Newburgh.</h1>
+        <!-- The one main headline of the page -->
+        <p class="lead">Jimmy finds the real problem, fixes it at a fair price and gets you back on the road fast. NYS inspections done right here, no appointment needed.</p>
+        <!-- Intro paragraph -->
+        <div class="btn-row">
+          <!-- Row of two buttons -->
+          <a class="btn btn-primary btn-lg" href="tel:+18455612687">Call the shop</a>
+          <!-- Main action: start a phone call -->
+          <a class="btn btn-ghost btn-lg" href="https://www.google.com/maps/dir/?api=1&amp;destination=93+S+Robinson+Ave+Newburgh+NY+12550">Get directions</a>
+          <!-- Second option: open directions -->
+        </div>
+      </div>
+    </section>
+
+    <ul class="facts wrap" aria-label="Quick facts">
+      <!-- Four quick-fact cards, pulled up over the hero's bottom edge -->
+      <li class="fact"><span class="fact-label">Open</span><span class="fact-value">Mon – Sat</span></li>
+      <!-- Days and hours -->
+      <li class="fact"><span class="fact-label">Since</span><span class="fact-value">30 years in business</span></li>
+      <!-- How long they have been open -->
+      <li class="fact"><span class="fact-label">Inspections</span><span class="fact-value">NYS, walk-ins welcome</span></li>
+      <!-- Parts promise from reviews -->
+      <li class="fact"><span class="fact-label">Find us</span><span class="fact-value">93 S Robinson Ave</span></li>
+      <!-- Address -->
+    </ul>
+
+    <section class="services wrap" aria-labelledby="why-title">
+      <!-- Why people pick Jimmy's, as four cards -->
+      <p class="eyebrow">Why Jimmy's</p>
+      <!-- Small label above the heading -->
+      <h2 id="why-title">Honest work. Fair prices.</h2>
+      <!-- Section heading -->
+      <div class="card-grid">
+        <!-- Grid of cards that stack on phones -->
+        <article class="service-card">
+          <!-- One card -->
+          <h3>Honest, period</h3>
+          <!-- Card heading -->
+          <p>Customers call Jimmy the honest mechanic that's so hard to find these days.</p>
+          <!-- Card text -->
+        </article>
+        <article class="service-card">
+          <!-- One card -->
+          <h3>Fair prices</h3>
+          <!-- Card heading -->
+          <p>Quick, affordable repairs, with only the work your car needs.</p>
+          <!-- Card text -->
+        </article>
+        <article class="service-card">
+          <!-- One card -->
+          <h3>Finds the real problem</h3>
+          <!-- Card heading -->
+          <p>Leaks, warning lights and strange noises tracked down, fixed and reset.</p>
+          <!-- Card text -->
+        </article>
+        <article class="service-card">
+          <!-- One card -->
+          <h3>Friendly shop</h3>
+          <!-- Card heading -->
+          <p>Jimmy and his staff are pleasant, quick and easy to talk to.</p>
+          <!-- Card text -->
+        </article>
+      </div>
+    </section>
+
+    <section id="services" class="prices" aria-labelledby="services-title">
+      <!-- Dark band with the services list -->
+      <div class="prices-inner wrap">
+        <!-- Two columns: services and a photo -->
+        <div class="prices-text">
+          <!-- Left column -->
+          <p class="eyebrow eyebrow-light">Services</p>
+          <!-- Small label -->
+          <h2 id="services-title">What we fix.</h2>
+          <!-- Section heading -->
+          <ul class="price-list">
+            <!-- The list of services -->
+            <li><span class="name">NYS inspections</span><span class="svc-desc">Licensed inspection station, no appointment needed.</span></li>
+            <!-- Diagnostics -->
+            <li><span class="name">Diagnostics and warning lights</span><span class="svc-desc">Find the cause, fix it and reset the light.</span></li>
+            <!-- Engine work -->
+            <li><span class="name">Leaks and fluids</span><span class="svc-desc">Fluids checked, leaks found, bad parts replaced.</span></li>
+            <!-- Tires and flats -->
+            <li><span class="name">Timing belts and water pumps</span><span class="svc-desc">Big jobs, done quick.</span></li>
+            <!-- Maintenance -->
+          </ul>
+          <p class="price-note">Call the shop for a quote or to bring your car in.</p>
+          <!-- Note about prices -->
+        </div>
+        <img class="cut-img" src="images/work.jpg" alt="A mechanic in black gloves checking the oil dipstick under the hood, lit by a work light" width="1200" height="1500" loading="lazy">
+        <!-- Tire work photo -->
+      </div>
+    </section>
+
+    <section class="inside wrap" aria-labelledby="inside-title">
+      <!-- Shop photo with the three-step process -->
+      <img class="inside-img" src="images/shop.jpg" alt="A clean shop bay with a car, hood up, beside a red tool chest and a diagnostic scanner" width="1200" height="1600" loading="lazy">
+      <!-- Tall shop photo -->
+      <div class="inside-text">
+        <!-- Right column -->
+        <p class="eyebrow">Getting it fixed</p>
+        <!-- Small label -->
+        <h2 id="inside-title">Easy as 1, 2, 3.</h2>
+        <!-- Section heading -->
+        <ol class="steps">
+          <!-- Numbered list of steps -->
+          <li><strong>Call or pull in.</strong> 845-561-2687. Inspections need no appointment.</li>
+          <!-- Step one -->
+          <li><strong>Get an honest answer.</strong> What's wrong, what it needs and what it costs.</li>
+          <!-- Step two -->
+          <li><strong>Back on the road.</strong> 93 South Robinson Ave, Monday through Saturday.</li>
+          <!-- Step three -->
+        </ol>
+        <a class="btn btn-primary btn-lg" href="tel:+18455612687">Call 845-561-2687</a>
+        <!-- Button at the end of the steps -->
+      </div>
+    </section>
+
+    <section id="reviews" class="reviews" aria-labelledby="reviews-title">
+      <!-- Real customer quotes from Google -->
+      <div class="wrap">
+        <!-- Centered column -->
+        <p class="eyebrow">Reviews</p>
+        <!-- Small label -->
+        <h2 id="reviews-title">4.5 stars from 79 drivers.</h2>
+        <!-- Section heading -->
+        <div class="card-grid">
+          <!-- Grid of review cards -->
+          <figure class="review">
+            <!-- One review -->
+            <blockquote>"Jimmy's was quick, affordable, and cordial in working on my vehicle."</blockquote>
+            <!-- The quote -->
+            <figcaption>Google review</figcaption>
+            <!-- Where the quote came from -->
+          </figure>
+          <figure class="review">
+            <!-- One review -->
+            <blockquote>"He is honest and does great work at reasonable prices."</blockquote>
+            <!-- The quote -->
+            <figcaption>Google review</figcaption>
+            <!-- Where the quote came from -->
+          </figure>
+          <figure class="review">
+            <!-- One review -->
+            <blockquote>"Great experience all around."</blockquote>
+            <!-- The quote -->
+            <figcaption>Google review</figcaption>
+            <!-- Where the quote came from -->
+          </figure>
+        </div>
+        <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Jimmy%27s+Auto+Care+93+S+Robinson+Ave+Newburgh+NY">Read all reviews on Google</a>
+        <!-- Link to the full list of reviews -->
+      </div>
+    </section>
+
+    <section id="visit" class="visit" aria-labelledby="visit-title">
+      <!-- Dark band with address, phone and hours -->
+      <div class="visit-inner wrap">
+        <!-- Two columns -->
+        <div class="visit-text">
+          <!-- Left column -->
+          <p class="eyebrow eyebrow-light">Visit</p>
+          <!-- Small label -->
+          <h2 id="visit-title">Bring it in.</h2>
+          <!-- Section heading -->
+          <address>93 S Robinson Ave<br>Newburgh, NY 12550</address>
+          <!-- Street address -->
+          <p><a class="phone" href="tel:+18455612687">845-561-2687</a></p>
+          <!-- Phone number that starts a call -->
+          <div class="btn-row">
+            <!-- Buttons -->
+            <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=93+S+Robinson+Ave+Newburgh+NY+12550">Get directions</a>
+            <!-- Opens directions in Maps -->
+            <a class="btn btn-ghost" href="tel:+18455612687">Call now</a>
+            <!-- Second way to call -->
+          </div>
+        </div>
+        <dl class="hours-table">
+          <!-- Hours as a list of day and time pairs -->
+          <div class="hours-row"><dt>Monday</dt><dd>8:30 AM – 5 PM</dd></div>
+          <!-- Monday -->
+          <div class="hours-row"><dt>Tuesday</dt><dd>8:30 AM – 5 PM</dd></div>
+          <!-- Tuesday -->
+          <div class="hours-row"><dt>Wednesday</dt><dd>8:30 AM – 5 PM</dd></div>
+          <!-- Wednesday -->
+          <div class="hours-row"><dt>Thursday</dt><dd>8:30 AM – 5 PM</dd></div>
+          <!-- Thursday -->
+          <div class="hours-row"><dt>Friday</dt><dd>8:30 AM – 5 PM</dd></div>
+          <!-- Friday -->
+          <div class="hours-row"><dt>Saturday</dt><dd>8:30 AM – 12 PM</dd></div>
+          <!-- Saturday -->
+          <div class="hours-row"><dt>Sunday</dt><dd>Closed</dd></div>
+          <!-- Sunday -->
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <!-- Small print at the bottom -->
+    <p>© 2026 Jimmy's Auto Care · Newburgh, NY</p>
+    <!-- Business name line -->
+    <p>Concept by <a href="https://guerz.lol">Guerz</a> · Photos are illustrations</p>
+    <!-- Credit, plus an honest note that the photos aren't the shop's own -->
+  </footer>
+</body>
+</html>

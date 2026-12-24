@@ -170,3 +170,58 @@ h1, h2 { font-weight: 800; letter-spacing: 0; text-transform: uppercase; } /* he
   .hero-shade { background: linear-gradient(0deg, rgba(23, 24, 28, 0.97) 0%, rgba(23, 24, 28, 0.78) 55%, rgba(23, 24, 28, 0.25) 100%); } /* stronger bottom-up shade on phones */
   .hero-img { object-position: 65% 50%; } /* keep the car on the lift in view on phones */
 }
+
+/* ===== Jimmy's own look: the pegboard wall over the workbench ===== */
+.jimmys { --toolbox: #C8102E; --toolbox-dark: #8F0B20; --masonite: #A97A4E; --manila: #F2E2B8; --grease: #1B1A19; --steel: #C9CDD2; background: #EFEDE8; } /* toolbox red, pegboard brown, manila tags, grease black */
+.jimmys h1, .jimmys h2 { text-transform: uppercase; letter-spacing: 0.01em; } /* condensed capitals, like toolbox lettering */
+.jimmys h2 { color: var(--grease); } /* dark headings on light bands */
+.jimmys .visit h2 { color: #fff; } /* white on the dark visit band */
+.jimmys .hero-shade { background: linear-gradient(90deg, rgba(27, 26, 25, 0.92) 0%, rgba(27, 26, 25, 0.55) 45%, rgba(27, 26, 25, 0.05) 75%), linear-gradient(0deg, rgba(27, 26, 25, 0.95) 0%, rgba(27, 26, 25, 0) 55%); } /* grease-black shade */
+.jimmys .site-header, .jimmys .visit { background-color: var(--grease); } /* dark header and visit band */
+.jimmys .flag-stripe { height: 12px; background: linear-gradient(180deg, #E8EAED, #9AA0A6 45%, #E8EAED 55%, #7C838A); } /* a brushed-steel toolbox handle */
+.jimmys .eyebrow, .jimmys .fact-label { text-transform: none; letter-spacing: 0; font-size: 1rem; color: var(--toolbox); } /* plain red labels */
+.jimmys .eyebrow-light { color: var(--manila); } /* manila labels on dark */
+.jimmys .logo span { color: var(--toolbox); } /* red line under the name */
+
+/* A round window decal in the hero */
+.jimmys .inspect-badge { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; width: 112px; height: 112px; margin: 0 0 22px; border-radius: 50%; background: var(--manila); color: var(--grease); font-family: var(--head); font-weight: 800; font-size: 1.35rem; text-transform: uppercase; line-height: 1; box-shadow: inset 0 0 0 5px var(--manila), inset 0 0 0 7px var(--toolbox); transform: rotate(-8deg); } /* manila circle with a red ring */
+.jimmys .inspect-badge span { font-size: 0.85rem; letter-spacing: 0.04em; color: var(--toolbox); } /* small red word on top */
+
+/* Services hang as manila tags on a pegboard */
+.jimmys .prices { background-color: var(--masonite); background-image: radial-gradient(circle, rgba(40, 24, 12, 0.75) 0 3px, transparent 3.5px); background-size: 26px 26px; color: var(--grease); } /* brown board with a grid of holes */
+.jimmys .prices h2 { color: #fff; text-shadow: 0 2px 0 rgba(0, 0, 0, 0.35); } /* white heading on the board */
+.jimmys .prices .eyebrow-light { color: var(--manila); } /* manila label */
+.jimmys .price-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 30px 22px; } /* tags in a grid, like they're pinned up */
+.jimmys .price-list li { position: relative; display: block; padding: 34px 20px 20px; border: 0; background: var(--manila); border-radius: 4px 4px 4px 4px; clip-path: polygon(14% 0, 86% 0, 100% 12%, 100% 100%, 0 100%, 0 12%); box-shadow: 0 6px 0 rgba(0, 0, 0, 0.15); } /* a shipping tag with clipped top corners */
+.jimmys .price-list li::before { content: ""; position: absolute; top: 12px; left: 50%; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: var(--masonite); box-shadow: 0 0 0 3px var(--steel); } /* the tag's metal-ringed hole */
+.jimmys .price-list li:nth-child(odd) { transform: rotate(-1.5deg); } /* tags hang a little crooked */
+.jimmys .price-list li:nth-child(even) { transform: rotate(1.2deg); } /* the other way on the next one */
+.jimmys .price-list .name { font-family: var(--head); font-weight: 800; text-transform: uppercase; font-size: 1.3rem; line-height: 1.1; color: var(--toolbox-dark); } /* service name stamped in red */
+.jimmys .svc-desc { color: #3D342A; } /* dark text on manila */
+.jimmys .prices .price-note { color: #fff; font-weight: 600; text-shadow: 0 1px 0 rgba(0, 0, 0, 0.4); } /* readable note on the board */
+.jimmys .cut-img { border-radius: 6px; border: 10px solid var(--grease); box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35); } /* photo framed in black */
+
+/* Toolbox-red buttons, plain panels */
+.jimmys .service-card, .jimmys .fact, .jimmys .steps li, .jimmys .review { border: 0; box-shadow: none; border-radius: 8px; } /* plain panels */
+.jimmys .service-card { background: #fff; border-left: 6px solid var(--toolbox); } /* red edge */
+.jimmys .service-card:hover { transform: none; } /* no hover lift */
+.jimmys .btn-primary { background: var(--toolbox); box-shadow: none; } /* red button */
+.jimmys .btn-primary:hover { background: var(--toolbox-dark); } /* darker on hover */
+.jimmys .steps li::before { background: var(--grease); } /* black number disc */
+.jimmys .review::before { color: #D99A1C; } /* gold stars */
+.jimmys .text-link { color: var(--toolbox); } /* red links */
+.jimmys .phone { color: var(--manila); } /* manila phone number on dark */
+.jimmys .link-row { display: flex; flex-wrap: wrap; column-gap: 28px; margin-top: 28px; } /* review links side by side */
+.jimmys .link-row .text-link { margin-top: 0; } /* the row holds the space above */
+
+/* ===== Phone action bar ===== */
+.action-bar { display: none; } /* hidden on bigger screens */
+@media (max-width: 640px) {
+  .jimmys .action-bar { display: grid; grid-template-columns: 1.4fr 1fr; position: fixed; left: 0; right: 0; bottom: 0; z-index: 15; } /* two buttons pinned to the bottom */
+  .jimmys .action-bar a { padding: 16px 6px; text-align: center; font-weight: 700; text-decoration: none; color: #fff; background: var(--grease); } /* dark Directions */
+  .jimmys .action-bar .action-main { background: var(--toolbox); } /* red Call button */
+  .jimmys { padding-bottom: 60px; } /* room so the bar never covers the footer */
+  .jimmys .hero .btn-row { display: none; } /* the bottom bar already has these */
+  .jimmys .inspect-badge { width: 92px; height: 92px; font-size: 1.1rem; } /* smaller decal on phones */
+}
+.jimmys .prices .eyebrow-light { color: #fff; font-weight: 700; text-shadow: 0 1px 0 rgba(0, 0, 0, 0.4); } /* white label so it reads on the brown board */

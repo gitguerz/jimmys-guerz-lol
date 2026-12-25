@@ -1,312 +1,233 @@
 <!DOCTYPE html>
-<!-- Tells the browser this is a modern HTML5 page -->
 <html lang="en">
-<!-- Page language is English, for screen readers and search engines -->
 <head>
-  <!-- Head holds info about the page, not visible content -->
-  <meta charset="utf-8">
-  <!-- Lets the page show any character -->
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- Makes the page fit phone screens instead of zooming out -->
-  <meta name="robots" content="noindex, nofollow">
-  <!-- Keeps this concept out of Google so it never competes with the real shop -->
-  <title>Jimmy's Auto Care — Website Concept by Guerz</title>
-  <!-- Text shown on the browser tab -->
-  <meta name="description" content="A homepage concept for Jimmy's Auto Care on South Robinson Avenue in Newburgh, NY, designed by Guerz.">
-  <!-- Short summary for link previews -->
-  <meta name="theme-color" content="#17181C">
-  <!-- Tints the phone browser bar to match the header -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <!-- Opens the connection to Google Fonts early so fonts load faster -->
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <!-- Same, for the server that sends the font files -->
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@700;800&family=Inter:wght@400;600;700&display=swap">
-  <!-- Loads two fonts: Saira Condensed for headings, Inter for body text -->
-  <link rel="stylesheet" href="styles.css?v=2">
-  <!-- Loads all the site's styles from one shared file -->
-  <!-- The block below is business info written for Google, not for people: it helps the shop show up in Maps and search once this is its real site. Values come from its Google listing. -->
+  <meta charset="utf-8">                                                       <!-- text encoding -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">         <!-- fit phones, zoom stays allowed -->
+  <title>Jimmy's Auto Care | Inspections and Auto Repair in Newburgh, NY (concept by Guerz)</title> <!-- tab title and search headline -->
+  <meta name="description" content="NYS inspections, oil changes, leaks and engine work at 93 S Robinson Ave, Newburgh, NY. Call Jimmy's Auto Care: 845-561-2687. Website concept by Guerz."> <!-- search snippet -->
+  <meta name="robots" content="noindex">                                       <!-- a concept: keep it out of search until the owner says yes -->
+  <link rel="canonical" href="https://jimmys.guerz.lol/">                      <!-- the one true address of this page -->
+  <meta property="og:type" content="website">                                  <!-- link previews: what this is -->
+  <meta property="og:title" content="Jimmy's Auto Care | Inspections and Auto Repair in Newburgh, NY"> <!-- link previews: headline -->
+  <meta property="og:description" content="Play inspector for a minute, then bring the real car to 93 S Robinson Ave. Website concept by Guerz."> <!-- link previews: blurb -->
+  <meta property="og:url" content="https://jimmys.guerz.lol/">                 <!-- link previews: address -->
+  <meta property="og:locale" content="en_US">                                  <!-- link previews: language -->
+  <meta property="og:image" content="https://jimmys.guerz.lol/images/og.jpg">  <!-- link previews: picture -->
+  <meta property="og:image:alt" content="A bright orange sedan seen head-on with its headlights on"> <!-- and its description -->
+  <meta name="twitter:card" content="summary_large_image">                     <!-- big picture on X -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">                  <!-- warm up the font server -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>         <!-- and its file server -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;700;900&family=Yellowtail&display=swap"> <!-- Overpass comes from highway signs, Yellowtail from chrome car badges -->
+  <link rel="stylesheet" href="styles.css?v=20261225a">                        <!-- all the styles, date-stamped -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "AutoRepair",
+    "@id": "https://jimmys.guerz.lol/#shop",
     "name": "Jimmy's Auto Care",
+    "description": "Auto repair shop in Newburgh, NY: New York State inspections, oil changes, leaks, warning lights, timing belts and water pumps.",
+    "url": "https://jimmys.guerz.lol/",
+    "image": "https://jimmys.guerz.lol/images/og.jpg",
     "telephone": "+1-845-561-2687",
+    "paymentAccepted": "Credit card",
     "address": { "@type": "PostalAddress", "streetAddress": "93 S Robinson Ave", "addressLocality": "Newburgh", "addressRegion": "NY", "postalCode": "12550", "addressCountry": "US" },
     "geo": { "@type": "GeoCoordinates", "latitude": 41.4964716, "longitude": -74.0215552 },
+    "hasMap": "https://www.google.com/maps?cid=5124300414051241238",
     "openingHoursSpecification": [
       { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:30", "closes": "17:00" },
       { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:30", "closes": "12:00" }
-    ],
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": 4.5, "reviewCount": 79 }
+    ]
   }
-  </script>
-  <!-- End of the business info for Google -->
+  </script> <!-- facts for Google Search and Maps -->
 </head>
-<body class="jimmys">
-  <!-- Body holds everything people see -->
+<body>
+  <a class="skip" href="#main">Skip to content</a>                             <!-- keyboard shortcut past the header -->
+  <aside class="concept" aria-label="About this concept"><p>Concept homepage by <a href="https://guerz.lol/websites.html">Guerz</a>. Not Jimmy's Auto Care's official site.</p></aside> <!-- honest banner, in its own landmark -->
 
-  <a class="skip-link" href="#main">Skip to content</a>
-  <!-- Hidden link that appears on keyboard focus so keyboard users can jump past the nav -->
-
-  <p class="concept-banner">Concept homepage by <a href="https://guerz.lol">Guerz</a>. Not Jimmy's Auto Care's official site.</p>
-  <!-- Honest label so nobody mistakes this for the real site -->
-
-  <header class="site-header">
-    <!-- Top bar with the name and navigation -->
-    <div class="header-inner wrap">
-      <!-- Keeps the header content in the centered column -->
-      <a class="logo" href="#top">Jimmy's<span>Auto Care</span></a>
-      <!-- The shop's name, which links back to the top -->
-      <nav aria-label="Main">
-        <!-- Main navigation, labeled for screen readers -->
-        <a class="nav-link" href="#services">Services</a>
-        <!-- Jumps to the services -->
-        <a class="nav-link" href="#reviews">Reviews</a>
-        <!-- Jumps to the reviews -->
-        <a class="nav-link" href="#visit">Visit</a>
-        <!-- Jumps to the address and hours -->
-        <a class="btn btn-primary" href="tel:+18455612687">Call 845-561-2687</a>
-        <!-- Tapping on a phone starts a call -->
-      </nav>
-    </div>
+  <header class="top">
+    <a class="brand" href="#main"><span class="script">Jimmy's</span> Auto Care</a> <!-- name, with a car-badge script -->
+    <nav class="nav" aria-label="Main">                                        <!-- page sections -->
+      <a href="#inspection">Inspections</a>
+      <a href="#repairs">Repairs</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Hours and directions</a>
+    </nav>
+    <a class="btn btn-main" href="tel:+18455612687">Call 845-561-2687</a>      <!-- phone -->
   </header>
-  <div class="flag-stripe" aria-hidden="true"></div>
-  <!-- Checkered-flag strip under the header -->
 
-  <main id="main">
-    <!-- Main content; the skip link lands here -->
+  <main id="main" tabindex="-1">
+    <!-- HERO: you are the inspector. Six buttons, six parts of the car. -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="say">
+        <h1 id="hero-title">Get inspected at Jimmy's.</h1>                      <!-- what and who -->
+        <p class="lede">Auto repair and New York State inspections on South Robinson Avenue in Newburgh. <strong id="open"></strong></p> <!-- where, plus open or closed from the script -->
+      </div>
 
-    <section id="top" class="hero">
-      <!-- First screen: full-width photo with the headline on top -->
-      <img class="hero-img" src="images/hero.jpg" alt="A clean neighborhood auto repair shop with its garage door open and a sedan up on the lift" width="1600" height="900">
-      <!-- Hero photo; width and height stop the page jumping while it loads -->
-      <div class="hero-shade"></div>
-      <!-- Dark gradient over the photo so the white text stays readable -->
-      <div class="hero-text wrap">
-        <!-- The words that sit on top of the photo -->
-        <p class="inspect-badge" aria-hidden="true"><span>Inspection</span>Station</p>
-        <!-- A round badge like a window decal, just decoration, so screen readers skip it -->
-        <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span> 4.5 from 79 Google reviews</p>
-        <!-- Star rating badge -->
-        <h1>Honest auto repair in Newburgh.</h1>
-        <!-- The one main headline of the page -->
-        <p class="lead">Jimmy finds the real problem, fixes it at a fair price and gets you back on the road fast. NYS inspections done right here, no appointment needed.</p>
-        <!-- Intro paragraph -->
-        <div class="btn-row">
-          <!-- Row of two buttons -->
-          <a class="btn btn-primary btn-lg" href="tel:+18455612687">Call the shop</a>
-          <!-- Main action: start a phone call -->
-          <a class="btn btn-ghost btn-lg" href="https://www.google.com/maps/dir/?api=1&amp;destination=93+S+Robinson+Ave+Newburgh+NY+12550">Get directions</a>
-          <!-- Second option: open directions -->
-        </div>
+      <!-- THE CAR: drawn head-on. Each group with an id is moved or lit by the script. -->
+      <svg class="car" id="car" viewBox="0 0 640 446" role="img" aria-label="A bright orange 1970s style sedan seen from the front. Its license plate reads 561-2687, the shop's phone number.">
+        <defs>
+          <clipPath id="glass"><path d="M188 194 L220 80 Q223 68 236 68 L404 68 Q417 68 420 80 L452 194 Z"/></clipPath> <!-- keeps the inside of the car inside the windshield -->
+          <clipPath id="disc"><circle cx="320" cy="222" r="218"/></clipPath>    <!-- keeps the rays inside the big circle -->
+        </defs>
+        <circle class="sky" cx="320" cy="222" r="218"/>                         <!-- the big circle: dusk, then lit by the headlights -->
+        <g clip-path="url(#disc)"><g id="rays" class="rays"></g></g>            <!-- sunburst for a full pass, filled in by the script -->
+        <rect class="road" x="0" y="430" width="640" height="16"/>              <!-- the road -->
+        <g id="wheelL"><rect class="tire" x="92" y="372" width="66" height="66" rx="12"/><path class="tread" d="M108 376v58M125 376v58M142 376v58"/></g>  <!-- front wheel, turns with the steering -->
+        <g id="wheelR"><rect class="tire" x="482" y="372" width="66" height="66" rx="12"/><path class="tread" d="M498 376v58M515 376v58M532 376v58"/></g> <!-- the other front wheel -->
+        <g id="body" class="body">                                              <!-- everything that bounces on the springs -->
+          <path class="paint" d="M166 206 L204 72 Q210 48 236 46 L404 46 Q430 48 436 72 L474 206 Z"/> <!-- roof and pillars -->
+          <g clip-path="url(#glass)">                                           <!-- what you see through the windshield -->
+            <rect class="glass" x="180" y="60" width="280" height="140"/>
+            <path class="seat" d="M222 200v-54q0-14 14-14h54q14 0 14 14v54zM240 132v-26q0-8 8-8h30q8 0 8 8v26zM336 200v-54q0-14 14-14h54q14 0 14 14v54zM354 132v-26q0-8 8-8h30q8 0 8 8v26z"/> <!-- two seats with headrests -->
+            <path class="belt belt-off" d="M424 84 L431 200"/>                  <!-- seat belt hanging loose -->
+            <path class="belt belt-on" d="M424 84 L346 200"/>                   <!-- seat belt pulled across -->
+            <rect class="buckle belt-on" x="340" y="176" width="26" height="18" rx="3"/> <!-- the buckle -->
+            <g id="steer"><circle class="wheel-rim" cx="377" cy="192" r="36"/><path class="wheel-rim" d="M341 192h72M377 192v36"/></g> <!-- steering wheel -->
+            <rect class="ink" x="296" y="74" width="48" height="16" rx="5"/>    <!-- rear-view mirror -->
+            <g id="drops" class="drops"></g>                                    <!-- rain, filled in by the script -->
+          </g>
+          <path class="line" d="M188 194 L220 80 Q223 68 236 68 L404 68 Q417 68 420 80 L452 194 Z"/> <!-- windshield rubber -->
+          <g id="wipeA" transform="translate(296 197) rotate(-84)"><path class="wiper" d="M0 0V-96"/></g> <!-- wiper -->
+          <g id="wipeB" transform="translate(404 197) rotate(-84)"><path class="wiper" d="M0 0V-96"/></g> <!-- wiper -->
+          <path class="paint" d="M166 176h-34q-12 0-12 12v12q0 10 12 10h38zM474 176h34q12 0 12 12v12q0 10-12 10h-38z"/> <!-- door mirrors -->
+          <path class="paint" d="M118 204 H522 Q542 208 550 240 L560 296 H80 L90 240 Q98 208 118 204 Z"/> <!-- hood -->
+          <path class="crease" d="M216 206 L190 292 M424 206 L450 292"/>        <!-- hood creases -->
+          <text class="badge" x="320" y="266" text-anchor="middle">Jimmy's</text> <!-- chrome badge -->
+          <rect class="ink" x="76" y="286" width="488" height="72" rx="10"/>    <!-- grille -->
+          <path class="bars" d="M224 302H416M224 314H416M224 326H416M224 338H416"/> <!-- grille bars -->
+          <g class="lamps"><circle cx="122" cy="322" r="28"/><circle cx="184" cy="322" r="28"/><circle cx="456" cy="322" r="28"/><circle cx="518" cy="322" r="28"/></g> <!-- four headlights -->
+          <rect class="chrome" x="62" y="354" width="516" height="46" rx="10"/> <!-- bumper -->
+          <rect class="sig sigL" x="84" y="366" width="72" height="22" rx="4"/> <!-- turn signal -->
+          <rect class="sig sigR" x="484" y="366" width="72" height="22" rx="4"/> <!-- turn signal -->
+          <rect class="plate" x="236" y="346" width="168" height="62" rx="6"/>  <!-- license plate -->
+          <text class="plate-no" x="320" y="393" text-anchor="middle">561-2687</text> <!-- the shop's number -->
+          <text class="plate-top" x="320" y="363" text-anchor="middle">Call Jimmy's</text>
+          <g class="pass"><circle cx="262" cy="136" r="44"/><path d="M240 134l14 15 28-31"/><text x="262" y="166" text-anchor="middle">6 of 6</text></g> <!-- our own badge, nothing like the state's sticker -->
+        </g>
+        <g class="honk"><path d="M40 296q-16 26 0 52M20 280q-26 42 0 84M600 296q16 26 0 52M620 280q26 42 0 84"/></g> <!-- horn, drawn so you can see it -->
+      </svg>
+
+      <div class="desk">
+        <p class="hint" id="hint" role="status">You're the inspector. Hit the headlights.</p> <!-- what to do; screen readers hear it change -->
+        <ul class="checks">                                                     <!-- the six checks -->
+          <li><button type="button" data-do="lights"><span class="box" aria-hidden="true"></span>Headlights<span class="sr-only"></span></button></li>
+          <li><button type="button" data-do="signals"><span class="box" aria-hidden="true"></span>Signals<span class="sr-only"></span></button></li>
+          <li><button type="button" data-do="wipers"><span class="box" aria-hidden="true"></span>Wipers<span class="sr-only"></span></button></li>
+          <li><button type="button" data-do="horn"><span class="box" aria-hidden="true"></span>Horn<span class="sr-only"></span></button></li>
+          <li><button type="button" data-do="steering"><span class="box" aria-hidden="true"></span>Steering<span class="sr-only"></span></button></li>
+          <li><button type="button" data-do="belt"><span class="box" aria-hidden="true"></span>Seat belt<span class="sr-only"></span></button></li>
+        </ul>
+        <button type="button" class="btn btn-main" id="auto">Check it for me</button> <!-- always reaches the finish -->
       </div>
     </section>
 
-    <ul class="facts wrap" aria-label="Quick facts">
-      <!-- Four quick-fact cards, pulled up over the hero's bottom edge -->
-      <li class="fact"><span class="fact-label">Open</span><span class="fact-value">Mon – Sat</span></li>
-      <!-- Days and hours -->
-      <li class="fact"><span class="fact-label">Since</span><span class="fact-value">30 years in business</span></li>
-      <!-- How long they have been open -->
-      <li class="fact"><span class="fact-label">Inspections</span><span class="fact-value">NYS, walk-ins welcome</span></li>
-      <!-- Parts promise from reviews -->
-      <li class="fact"><span class="fact-label">Find us</span><span class="fact-value">93 S Robinson Ave</span></li>
-      <!-- Address -->
-    </ul>
-
-    <section class="services wrap" aria-labelledby="why-title">
-      <!-- Why people pick Jimmy's, as four cards -->
-      <p class="eyebrow">Why Jimmy's</p>
-      <!-- Small label above the heading -->
-      <h2 id="why-title">Honest work. Fair prices.</h2>
-      <!-- Section heading -->
-      <div class="card-grid">
-        <!-- Grid of cards that stack on phones -->
-        <article class="service-card">
-          <!-- One card -->
-          <h3>Honest, period</h3>
-          <!-- Card heading -->
-          <p>Customers call Jimmy the honest mechanic that's so hard to find these days.</p>
-          <!-- Card text -->
-        </article>
-        <article class="service-card">
-          <!-- One card -->
-          <h3>Fair prices</h3>
-          <!-- Card heading -->
-          <p>Quick, affordable repairs, with only the work your car needs.</p>
-          <!-- Card text -->
-        </article>
-        <article class="service-card">
-          <!-- One card -->
-          <h3>Finds the real problem</h3>
-          <!-- Card heading -->
-          <p>Leaks, warning lights and strange noises tracked down, fixed and reset.</p>
-          <!-- Card text -->
-        </article>
-        <article class="service-card">
-          <!-- One card -->
-          <h3>Friendly shop</h3>
-          <!-- Card heading -->
-          <p>Jimmy and his staff are pleasant, quick and easy to talk to.</p>
-          <!-- Card text -->
-        </article>
+    <!-- THE REAL INSPECTION: a service-manual drawing with numbered parts -->
+    <section class="sheet" id="inspection" aria-labelledby="insp-title">
+      <h2 id="insp-title">The real one goes further</h2>
+      <p>Every vehicle registered in New York needs an inspection at least once every 12 months. This is what the state has the inspector look at on cars and light trucks.</p>
+      <svg class="side" viewBox="0 0 900 290" role="img" aria-label="The same sedan from the side, with numbers marking the parts in the list below."> <!-- side view -->
+        <path class="paint" d="M40 214 L50 164 Q52 152 70 150 L270 138 L346 68 Q356 58 372 58 L604 58 Q620 58 630 68 L700 140 L842 150 Q858 152 860 168 L864 214 Q864 228 850 228 L52 228 Q38 228 40 214 Z"/> <!-- body -->
+        <path class="glass line" d="M300 138 L362 80 H470 V138 Z M488 80 H598 L654 138 H488 Z"/> <!-- windows -->
+        <path class="crease" d="M286 140 L300 226 M479 60 V226 M676 142 L664 226 M300 172 H664"/> <!-- doors -->
+        <path class="ink" d="M288 118h26v18h-26zM420 154h34v7h-34zM600 154h34v7h-34z"/> <!-- mirror and handles -->
+        <path class="line" d="M296 136 L346 90"/>                                <!-- wiper -->
+        <path class="lamp-on line" d="M46 166h26v24h-30z"/>                      <!-- headlight -->
+        <path class="tail line" d="M842 164h18l3 28h-21z"/>                      <!-- tail light -->
+        <path class="chrome" d="M24 206h70v18h-70zM816 206h64v18h-64z"/>         <!-- bumpers -->
+        <circle class="tire" cx="190" cy="228" r="50"/><circle class="chrome" cx="190" cy="228" r="24"/> <!-- front wheel -->
+        <circle class="tire" cx="720" cy="228" r="50"/><circle class="chrome" cx="720" cy="228" r="24"/> <!-- back wheel -->
+        <path class="road" d="M0 278h900v8h-900z"/>                              <!-- road -->
+        <g class="keys">                                                         <!-- numbers that match the list -->
+          <circle cx="520" cy="112" r="17"/><text x="520" y="119">1</text>
+          <circle cx="190" cy="228" r="17"/><text x="190" y="235">2</text>
+          <circle cx="262" cy="190" r="17"/><text x="262" y="197">3</text>
+          <circle cx="720" cy="262" r="17"/><text x="720" y="269">4</text>
+          <circle cx="58" cy="178" r="17"/><text x="58" y="185">5</text>
+          <circle cx="400" cy="112" r="17"/><text x="400" y="119">6</text>
+          <circle cx="336" cy="84" r="17"/><text x="336" y="91">7</text>
+          <circle cx="124" cy="176" r="17"/><text x="124" y="183">8</text>
+          <circle cx="292" cy="126" r="17"/><text x="292" y="133">9</text>
+          <circle cx="792" cy="184" r="17"/><text x="792" y="191">10</text>
+        </g>
+      </svg>
+      <ol class="parts">                                                         <!-- numbered because the drawing is -->
+        <li><strong>Seat belts</strong> work and are anchored.</li>
+        <li><strong>Brakes.</strong> A front wheel comes off so the pads can be seen.</li>
+        <li><strong>Steering and suspension.</strong> No loose joints, broken springs or bad frame rust.</li>
+        <li><strong>Tires</strong> have at least 2/32 inch of tread.</li>
+        <li><strong>Lights.</strong> Head, tail, brake, signal, backup, plate and hazards.</li>
+        <li><strong>Glass.</strong> No crack of 11 inches or more where the wipers sweep.</li>
+        <li><strong>Wipers</strong> run, and the blades are good.</li>
+        <li><strong>Horn</strong> is mounted and it honks.</li>
+        <li><strong>Mirrors</strong> are in place and not cracked.</li>
+        <li><strong>Fuel leaks.</strong> Any drip or puddle fails.</li>
+      </ol>
+      <div class="notes">
+        <p><strong>Check engine light on?</strong> Most gas cars from 1996 on also get an emissions test, and it looks at that light. Have it fixed first.</p>
+        <p><strong>Nothing gets fixed without your OK.</strong> A station needs your permission before it starts any repair.</p>
+        <p class="source">Source: <a href="https://dmv.ny.gov/new-york-state-vehicle-safetyemissions-inspection-program">New York State DMV</a>, read December 25, 2026.</p>
       </div>
     </section>
 
-    <section id="services" class="prices" aria-labelledby="services-title">
-      <!-- Dark band with the services list -->
-      <div class="prices-inner wrap">
-        <!-- Two columns: services and a photo -->
-        <div class="prices-text">
-          <!-- Left column -->
-          <p class="eyebrow eyebrow-light">Services</p>
-          <!-- Small label -->
-          <h2 id="services-title">What we fix.</h2>
-          <!-- Section heading -->
-          <ul class="price-list">
-            <!-- The list of services -->
-            <li><span class="name">NYS inspections</span><span class="svc-desc">Licensed inspection station, no appointment needed.</span></li>
-            <!-- Diagnostics -->
-            <li><span class="name">Diagnostics and warning lights</span><span class="svc-desc">Find the cause, fix it and reset the light.</span></li>
-            <!-- Engine work -->
-            <li><span class="name">Leaks and fluids</span><span class="svc-desc">Fluids checked, leaks found, bad parts replaced.</span></li>
-            <!-- Tires and flats -->
-            <li><span class="name">Timing belts and water pumps</span><span class="svc-desc">Big jobs, done quick.</span></li>
-            <!-- Maintenance -->
-          </ul>
-          <p class="price-note">Call the shop for a quote or to bring your car in.</p>
-          <!-- Note about prices -->
-        </div>
-        <img class="cut-img" src="images/work.jpg" alt="A mechanic in black gloves checking the oil dipstick under the hood, lit by a work light" width="1200" height="1500" loading="lazy">
-        <!-- Tire work photo -->
+    <!-- REPAIRS: only work that a customer described in a review -->
+    <section class="jobs" id="repairs" aria-labelledby="jobs-title">
+      <h2 id="jobs-title">What came in, and how it went</h2>
+      <dl>
+        <div><dt>Overdue inspection, then an oil change</dt><dd><q>Got both the inspection and oil change done in probably an hour.</q> <cite>Peter Politi, August 2025</cite></dd></div>
+        <div><dt>A small leak and a light on the dash</dt><dd><q>…they checked the car's fluids, found the leak, changed the bad part and reset the car's warning lights.</q> <cite>Kelly Eusse, October 2023</cite></dd></div>
+        <div><dt>Timing belt and water pump</dt><dd><q>I went in for work on my time belt and water pump, service was quick.</q> <cite>LONI, December 2025</cite></dd></div>
+        <div><dt>Inspection without an appointment</dt><dd><q>I came here for a vehicle inspection (no appointment needed)…</q> <cite>SC Johns, September 2025</cite></dd></div>
+      </dl>
+      <p class="ask">Got something else going on? <a href="tel:+18455612687">Call 845-561-2687</a> and describe it.</p>
+    </section>
+
+    <!-- REVIEWS: one big line, then every star rating, low ones too -->
+    <section class="word" id="reviews" aria-labelledby="word-title">
+      <h2 id="word-title" class="sr-only">Reviews</h2>
+      <blockquote>
+        <p>“…when he fixes your car...He really fixes your car.”</p>
+        <footer>Nancy Mondello, a customer for “10 years or more”, Google review, February 2021</footer>
+      </blockquote>
+      <div class="stars">
+        <p class="score"><strong>4.5</strong> out of 5 from 79 Google reviews, December 25, 2026</p>
+        <table>
+          <caption class="sr-only">Google reviews by star rating</caption>
+          <thead class="sr-only"><tr><th scope="col">Rating</th><th scope="col">Bar</th><th scope="col">Reviews</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">5 stars</th><td><svg viewBox="0 0 64 6" preserveAspectRatio="none" aria-hidden="true"><rect width="64" height="6"/></svg></td><td>64</td></tr>
+            <tr><th scope="row">4 stars</th><td><svg viewBox="0 0 64 6" preserveAspectRatio="none" aria-hidden="true"><rect width="5" height="6"/></svg></td><td>5</td></tr>
+            <tr><th scope="row">3 stars</th><td><svg viewBox="0 0 64 6" preserveAspectRatio="none" aria-hidden="true"><rect width="3" height="6"/></svg></td><td>3</td></tr>
+            <tr><th scope="row">2 stars</th><td><svg viewBox="0 0 64 6" preserveAspectRatio="none" aria-hidden="true"><rect width="1" height="6"/></svg></td><td>1</td></tr>
+            <tr><th scope="row">1 star</th><td><svg viewBox="0 0 64 6" preserveAspectRatio="none" aria-hidden="true"><rect width="6" height="6"/></svg></td><td>6</td></tr>
+          </tbody>
+        </table>
+        <p><a href="https://www.google.com/maps?cid=5124300414051241238">Read them all on Google</a></p>
       </div>
     </section>
 
-    <section class="inside wrap" aria-labelledby="inside-title">
-      <!-- Shop photo with the three-step process -->
-      <img class="inside-img" src="images/shop.jpg" alt="A clean shop bay with a car, hood up, beside a red tool chest and a diagnostic scanner" width="1200" height="1600" loading="lazy">
-      <!-- Tall shop photo -->
-      <div class="inside-text">
-        <!-- Right column -->
-        <p class="eyebrow">Getting it fixed</p>
-        <!-- Small label -->
-        <h2 id="inside-title">Easy as 1, 2, 3.</h2>
-        <!-- Section heading -->
-        <ol class="steps">
-          <!-- Numbered list of steps -->
-          <li><strong>Call or pull in.</strong> 845-561-2687. Inspections need no appointment.</li>
-          <!-- Step one -->
-          <li><strong>Get an honest answer.</strong> What's wrong, what it needs and what it costs.</li>
-          <!-- Step two -->
-          <li><strong>Back on the road.</strong> 93 South Robinson Ave, Monday through Saturday.</li>
-          <!-- Step three -->
-        </ol>
-        <a class="btn btn-primary btn-lg" href="tel:+18455612687">Call 845-561-2687</a>
-        <!-- Button at the end of the steps -->
+    <!-- VISIT -->
+    <section class="visit" id="visit" aria-labelledby="visit-title">
+      <div>
+        <h2 id="visit-title">93 South Robinson Avenue</h2>
+        <p>Newburgh, NY 12550. One customer was glad to find they take credit cards.</p>
+        <table class="hours">
+          <caption class="sr-only">Opening hours</caption>
+          <thead class="sr-only"><tr><th scope="col">Days</th><th scope="col">Hours</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Monday to Friday</th><td>8:30 AM to 5 PM</td></tr>
+            <tr><th scope="row">Saturday</th><td>8:30 AM to noon</td></tr>
+            <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+          </tbody>
+        </table>
+        <p class="go"><a class="btn btn-main" href="tel:+18455612687">Call 845-561-2687</a> <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=93+S+Robinson+Ave+Newburgh+NY+12550">Get directions</a></p>
       </div>
-    </section>
-
-    <section id="reviews" class="reviews" aria-labelledby="reviews-title">
-      <!-- Real customer quotes from Google -->
-      <div class="wrap">
-        <!-- Centered column -->
-        <p class="eyebrow">Reviews</p>
-        <!-- Small label -->
-        <h2 id="reviews-title">4.5 stars from 79 drivers.</h2>
-        <!-- Section heading -->
-        <div class="card-grid">
-          <!-- Grid of review cards -->
-          <figure class="review">
-            <!-- One review -->
-            <blockquote>"Jimmy's was quick, affordable, and cordial in working on my vehicle."</blockquote>
-            <!-- The quote -->
-            <figcaption>Google review</figcaption>
-            <!-- Where the quote came from -->
-          </figure>
-          <figure class="review">
-            <!-- One review -->
-            <blockquote>"He is honest and does great work at reasonable prices."</blockquote>
-            <!-- The quote -->
-            <figcaption>Google review</figcaption>
-            <!-- Where the quote came from -->
-          </figure>
-          <figure class="review">
-            <!-- One review -->
-            <blockquote>"Great experience all around."</blockquote>
-            <!-- The quote -->
-            <figcaption>Google review</figcaption>
-            <!-- Where the quote came from -->
-          </figure>
-        </div>
-        <div class="link-row">
-          <!-- Two review links side by side -->
-          <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Jimmy%27s+Auto+Care+93+S+Robinson+Ave+Newburgh+NY">Read all reviews on Google</a>
-          <!-- Link to the full list of reviews -->
-          <a class="text-link" href="https://search.google.com/local/writereview?placeid=ChIJedwNfA8y3YkRFk3prRMsHUc">Leave a review</a>
-          <!-- Opens Google's write-a-review box for the shop -->
-        </div>
-      </div>
-    </section>
-
-    <section id="visit" class="visit" aria-labelledby="visit-title">
-      <!-- Dark band with address, phone and hours -->
-      <div class="visit-inner wrap">
-        <!-- Two columns -->
-        <div class="visit-text">
-          <!-- Left column -->
-          <p class="eyebrow eyebrow-light">Visit</p>
-          <!-- Small label -->
-          <h2 id="visit-title">Bring it in.</h2>
-          <!-- Section heading -->
-          <address>93 S Robinson Ave<br>Newburgh, NY 12550</address>
-          <!-- Street address -->
-          <p>Easy to reach from New Windsor, Vails Gate and the Newburgh waterfront.</p>
-          <!-- Street address -->
-          <p><a class="phone" href="tel:+18455612687">845-561-2687</a></p>
-          <!-- Phone number that starts a call -->
-          <div class="btn-row">
-            <!-- Buttons -->
-            <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=93+S+Robinson+Ave+Newburgh+NY+12550">Get directions</a>
-            <!-- Opens directions in Maps -->
-            <a class="btn btn-ghost" href="tel:+18455612687">Call now</a>
-            <!-- Second way to call -->
-          </div>
-        </div>
-        <dl class="hours-table">
-          <!-- Hours as a list of day and time pairs -->
-          <div class="hours-row"><dt>Monday</dt><dd>8:30 AM – 5 PM</dd></div>
-          <!-- Monday -->
-          <div class="hours-row"><dt>Tuesday</dt><dd>8:30 AM – 5 PM</dd></div>
-          <!-- Tuesday -->
-          <div class="hours-row"><dt>Wednesday</dt><dd>8:30 AM – 5 PM</dd></div>
-          <!-- Wednesday -->
-          <div class="hours-row"><dt>Thursday</dt><dd>8:30 AM – 5 PM</dd></div>
-          <!-- Thursday -->
-          <div class="hours-row"><dt>Friday</dt><dd>8:30 AM – 5 PM</dd></div>
-          <!-- Friday -->
-          <div class="hours-row"><dt>Saturday</dt><dd>8:30 AM – 12 PM</dd></div>
-          <!-- Saturday -->
-          <div class="hours-row"><dt>Sunday</dt><dd>Closed</dd></div>
-          <!-- Sunday -->
-        </dl>
-      </div>
+      <iframe title="Map to Jimmy's Auto Care, 93 S Robinson Ave" src="https://www.google.com/maps?q=Jimmy%27s+Auto+Care+93+S+Robinson+Ave+Newburgh+NY+12550&amp;output=embed" loading="lazy"></iframe> <!-- map -->
     </section>
   </main>
 
-  <nav class="action-bar" aria-label="Quick actions">
-    <!-- Bar pinned to the bottom of phone screens -->
-    <a class="action-main" href="tel:+18455612687">Call the shop</a>
-    <!-- Starts a phone call -->
-    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=93+S+Robinson+Ave+Newburgh+NY+12550">Directions</a>
-    <!-- Opens directions in Maps -->
-  </nav>
-
-  <footer class="site-footer wrap">
-    <!-- Small print at the bottom -->
-    <p>© 2026 Jimmy's Auto Care · Newburgh, NY</p>
-    <!-- Business name line -->
-    <p>Concept by <a href="https://guerz.lol">Guerz</a> · Photos are illustrations</p>
-    <!-- Credit, plus an honest note that the photos aren't the shop's own -->
+  <footer class="foot">
+    <p>Design and code by <a href="https://guerz.lol/">Guerz</a>. Hours and reviews from Google, December 25, 2026. The inspection game is for fun and isn't a real inspection.</p>
   </footer>
+  <script src="js/inspect.js?v=20261225a" defer></script>                      <!-- the inspector game -->
 </body>
 </html>
